@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"> <!--Lista de caracteres-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Responsividad-->
+        <title>Cemex</title> <!--Titulo de la web-->
+        <link rel="stylesheet" href="styles.css"> <!--Relacion con css para que funcione-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!--Relacion con cloudflare para logos-->
+    </head>
+
+    <body>
+        <!--Encabezado-->
+        <header class="encabezado">
+            <h1>Cemex</h1>
+            <p>Pagina no oficial de Cemex dedicada a realizar una actividad de la universidad</p>
+        </header>
+        <!--Sección de proyectos-->
+        <main>
+            <section class="mision-vision">
+                <div class="bloque">
+                    <h2>Misión</h2>
+                    <p>Ofrecer servicios de calidad que contribuyan a mejorar la calidad de las construcciones</p>
+                </div>
+                <div class="divisor"></div><div class="bloque">
+                    <h2>Visión</h2>
+                    <p>Ser una empresa lider en material de calidad para construcción</p>
+                </div>
+
+            </section>
+            <section class="proyectos">
+                <h2>Proyectos Destacados</h2>
+                <article class="proyecto">
+                    <img src="imagenes/WEB_PRO_ParisBenches_Static_CLEAR-01.webp" alt="Proyecto Banca de luz estelar" class="imagen-izquierda">
+                    <div class="contenido-texto">
+                        <h2 class="nombre-proyecto">Bancas de luz Estelar</h2>
+                        <h4 class="ubicacion">Paris, Francia</h4>
+                        <p>Carlos Barba reimaginó el mobiliario urbano con un banco que combina luz y diseño, utilizando restos de concreto para demostrar que la función y la belleza pueden coexistir.
+                        </p>
+                        </div>
+                </article>
+                <article class="proyecto">
+                    <img src="imagenes/WEB_PRO_CasaLotoArticle_CLEAR_14_OpenGraph.webp" alt="Proyecto Casa Loto" class="imagen-izquierda">
+                    <div class="contenido-texto">
+                    <h2 class="nombre-proyecto">Casa Loto</h2>
+                    <h4 class="ubicacion">San José del Cabo, México</h4>
+                    <p>Casa Loto, de Ezequiel Farca, integra interiores, muebles y estructura desde adentro, creando un espacio continuo que refleja la vida diaria, para ser vivido, no solo admirado.
+                    </p>
+                    </div>
+                </article>
+                <article class="proyecto">
+                    <img src="imagenes/reflection-space-OpenGraph-1200x630.webp" alt="Proyecto Espacio de Reflexión" class="imagen-izquierda">
+                    <div class="contenido-texto">
+                    <h2 class="nombre-proyecto">Espacio de Reflexión</h2>
+                    <h4 class="ubicacion">Monterrey, Mexico</h4>
+                    <p>Espacio de Reflexión destaca el uso innovador de nuestro Concreto Aparentia, un concreto de alto rendimiento con un fuerte enfoque estético.
+                    </p>
+                    </div>
+                </article>
+
+            </section>
+
+            <!--Seccion de Contacto-->
+            <section class="Contacto">
+                <h2>Sección de Contacto</h2>
+                <!--Formulario sin funcion real-->
+                <form onsubmit="alert('Enviado'); return false;"> 
+                <div class="formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="ej: Juan Perez" required>
+                </div>
+                <div class="formulario">
+                    <label for="email">Correo electronico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="formulario">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea type="text" id="mensaje" name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+                </div>
+                <button type="submit" class="boton-enviar">Enviar Formulario</button>
+                </form>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="pie-de-pagina">
+                <p>&copy;2026 Cemex, S.A.B. de CV Reservados todos los derechos.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/cemexmx" target="_blank" rel="noopener" class="instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com/CEMEXMx" target="_blank" rel="noopener" class="twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://facebook.com/cemexmexico" target="_blank" rel="noopener" class="facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+                </div>
+        </footer>
+
+    </body>
+</html>
